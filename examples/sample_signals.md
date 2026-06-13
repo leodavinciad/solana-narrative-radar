@@ -1,0 +1,1 @@
+Solana signals this fortnight: subscriptions, allowances, AI agents with budgets, stablecoin billing, USDC checkout, Token-2022 transfer hooks, RPC infrastructure, SDK releases, developer tooling, and indexer demand.
